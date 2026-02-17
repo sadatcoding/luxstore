@@ -1,0 +1,32 @@
+body{
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    background: #000;
+    color: #d4af37;
+    text-align: center;
+}
+.header{
+    padding: 40px;
+    font-size: 28px;
+}
+.header span{
+    color: white;
+}
+.hero{
+    padding: 60px 20px;
+    border-top: 2px solid #d4af37;
+    border-bottom: 2px solid #d4af37;
+}
+.products{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 50px;
+}
+.box img{
+    width: 100%;
+    border: 2px solid #d4af37;
+}
+.box h3{
+    margin-top: 15px;
+}
